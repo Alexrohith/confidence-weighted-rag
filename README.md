@@ -85,7 +85,7 @@ This design prioritizes **faithfulness over fluency**, preventing confident but 
 - **Retrieval:** FAISS-based indexing and custom retrievers  
 - **Embeddings:** Sentence-level semantic embeddings  
 - **LLM Backend:** Local LLM via Ollama  
-- **Interface:** Streamlit-based user interface  
+- **Interface:** Streamlit-based user interfaces  
 
 The system is modular and extensible, supporting experimentation with alternative retrieval or arbitration strategies.
 
